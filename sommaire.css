@@ -1,0 +1,44 @@
+/* Centrer le titre et ajouter une couleur + animation */
+/* Style du titre principal */
+h1 {
+    color: #6c3483; /* violet foncé */
+    text-align: center;
+    font-size: 2.8em;
+    margin: 20px 0;
+    animation: glow 2s infinite alternate;
+}
+
+/* Animation douce violette */
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px #d2b4de,
+                     0 0 10px #d2b4de,
+                     0 0 15px #d2b4de;
+    }
+    to {
+        text-shadow: 0 0 15px #8e44ad,
+                     0 0 25px #8e44ad,
+                     0 0 35px #8e44ad;
+    }
+}
+
+/* Fond de la page */
+body {
+    background-color: #f0e6fa; /* violet très clair */
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Iframes (menu + contenu) */
+iframe {
+    border: none;
+}
+
+/* Option : léger espacement */
+iframe[name="menu"] {
+    background-color: #6c3483; /* violet foncé pour menu */
+}
+
+iframe[name="contenu"] {
+    background-color: #ffffff;
+}
